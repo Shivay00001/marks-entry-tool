@@ -1,5 +1,7 @@
 # Marks Entry Tool
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Enter student marks per subject; totals, percentage and grade per student, plus a class summary (average %, topper, lowest %).
 
 ## Run
